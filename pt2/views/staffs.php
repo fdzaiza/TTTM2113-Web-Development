@@ -49,7 +49,7 @@ ob_start();
                  
                 <div class="col-md-3">
                     <label for="email" class="form-label">Email <span class="text-danger" aria-hidden="true">*</span></label>
-                    <input name="staff_email" id="staff_email" type="email" class="form-control" placeholder="Enter Emel Address" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_email']) : ''; ?>" required min="0">
+                    <input name="staff_email" id="staff_email" type="email" class="form-control" placeholder="Enter Email Address" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_email']) : ''; ?>" required min="0">
                 </div>
             </div>
              
